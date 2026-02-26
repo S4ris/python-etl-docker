@@ -1,0 +1,16 @@
+# Pythone
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+
+# Environment files
+.env
+
+# Docker
+postgres_data/
+
+# OS
+.DS_Store
+Thumbs.db

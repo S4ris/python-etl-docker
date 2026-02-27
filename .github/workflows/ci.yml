@@ -16,4 +16,4 @@ jobs:
         uses: docker/setup-buildx-action@v3
 
       - name: Build Docker image
-        uses: docker build -t python-etl-test .
+        run: docker build -t python-etl-test .
